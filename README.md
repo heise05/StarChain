@@ -1,3 +1,5 @@
+Please stay tuned for the upcoming 1.20.4,1.21.X,26.X version.
+
 ⭐ StarChain – Advanced Vein Mining & Farming
 Mine smarter, farm faster, and enjoy a more convenient survival experience!
 
